@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bible Nook</title>
-<meta name="description" content="A quiet place to read Scripture. Turn pages like a real book, save the verses that stay with you, and build a daily reading habit on iPhone, iPad and Apple Watch.">
+<title>Bible Nook: Just you and the Word.</title>
+<meta name="description" content="Just you and the Word. A Bible with real pages and room in the margins, on iPhone, iPad and Apple Watch. Free, with no account and no ads.">
 <meta property="og:title" content="Bible Nook">
-<meta property="og:description" content="A quiet place to read Scripture, on iPhone, iPad and Apple Watch.">
+<meta property="og:description" content="Just you and the Word. Real pages and room in the margins, on iPhone, iPad and Apple Watch.">
 <meta property="og:image" content="https://biblenook.app/images/icon.png">
 <link rel="icon" href="images/n-e47c85ccf6.png">
 <link rel="apple-touch-icon" href="images/n-e47c85ccf6.png">
@@ -122,7 +122,7 @@ article { min-width: 0; overflow: hidden; border-radius: 24px; background: var(-
 .card-habit .card-media { background: #fbefe5; }
 .card-medals .card-media { background: #f6eedf; }
 .card-watch .card-media { background: #e7ecef; align-items: flex-start; }
-.card-friends .card-media { background: #eaf0ea; display: flex; align-items: center; padding: 22px; }
+.card-friends .card-media { background: #eaf0ea; }
 .section { padding-block: 72px; }
 .section.alt { background: var(--panel); }
 .section h2 { margin-bottom: 14px; }
@@ -136,15 +136,6 @@ article { min-width: 0; overflow: hidden; border-radius: 24px; background: var(-
 .watch-frame img { border-radius: 34px; background: #000; }
 .watches { display: flex; gap: 14px; justify-content: center; }
 .watches .watch-frame:nth-child(2) { margin-top: 30px; }
-.post { width: min(300px, 100%); padding: 16px 18px; border-radius: 20px; background: var(--white); box-shadow: 0 10px 30px #1a3a2a1f; font-size: 14px; }
-.post + .post { margin-top: 12px; }
-.post .who { display: flex; align-items: center; gap: 9px; font-weight: 600; }
-.post .who span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #e6efe9; font-size: 17px; }
-.post .who small { margin-left: auto; color: var(--muted); font-weight: 400; }
-.post q { display: block; margin: 9px 0 6px; padding-left: 10px; border-left: 3px solid #e2477a; font-family: "New York", Georgia, serif; font-size: 15px; quotes: none; }
-.post .meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; }
-.post .meta b { color: #e2477a; font-weight: 600; }
-.stack .post:nth-child(2) { margin-left: 34px; }
 .privacy { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
 .privacy div { padding: 22px; border-radius: 20px; background: var(--white); }
 .privacy h3 { margin: 0 0 6px; font-size: 19px; letter-spacing: -.005em; }
@@ -196,6 +187,7 @@ footer { padding-block: 22px; background: var(--panel); }
 .eyebrow-dark { display: block; color: #86868b; font-weight: 600; font-size: clamp(17px, 1.6vw, 21px); letter-spacing: 0; margin-bottom: 12px; }
 .lede-dark { color: #a1a1a6; max-width: 38ch; margin: 20px auto 0; font-size: clamp(19px, 2vw, 24px); line-height: 1.4; letter-spacing: .004em; }
 .lede-dark b { color: #f5f5f7; font-weight: 600; }
+.lede-dark.free { margin-top: 12px; }
 .big { font-size: clamp(40px, 7vw, 88px); font-weight: 700; letter-spacing: -.02em; line-height: 1.06; margin: 0; }
 .grad { background: linear-gradient(90deg, #4fa3ff, #0fbf86 30%, #f2b632 55%, #ff4f86 78%, #a868ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .reveal { opacity: 0; transform: translateY(36px); transition: opacity 1.1s cubic-bezier(.2,.7,.2,1), transform 1.1s cubic-bezier(.2,.7,.2,1); }
@@ -406,7 +398,7 @@ footer { padding-block: 22px; background: var(--panel); }
 .ipad .screen { position: absolute; left: 4.962%; top: 6.842%; width: 90.076%; height: 86.316%; border-radius: 1.6% / 2.3%; overflow: hidden; background: #fff; }
 /* Apple Watch Series 11, 46 mm, Silver with Forest Sport Loop: 560 × 880, screen 416 × 496 at (72, 192) */
 .watch, .watch-frame { aspect-ratio: 560 / 880; padding: 0; background: none; border-radius: 0; filter: drop-shadow(0 4cqw 8cqw rgba(0,0,0,.35)); }
-.watch::after, .watch-frame::after { background-image: url(images/bezel-watch.png); width: auto; height: auto; right: 0; top: 0; border-radius: 0; }
+.watch::after, .watch-frame::after { background-image: url(images/bezel-watch.png?v=5); width: auto; height: auto; right: 0; top: 0; border-radius: 0; }
 .watch .crown, .watch .side, .watch-frame::before { display: none; }
 .watch .case, .watch .glass { position: absolute; inset: 0; padding: 0; background: none; box-shadow: none; border-radius: 0; }
 .watch .glass img, .watch-frame img { position: absolute; left: 12.857%; top: 21.818%; width: 74.286%; height: 56.364%; padding: 0;
@@ -430,7 +422,6 @@ footer { padding-block: 22px; background: var(--panel); }
 /* iPhone Duo in Apple's Star White bezels: closed (outer screen) and opened flat (inner screen).
    Closed: 1574 × 2194, screen 1398 × 2034 at (88, 80). Open: 3093 × 2247, screen 2853 × 2007 at (120, 120). */
 .duo-figure { margin: 48px 0 0; text-align: center; }
-.duo-section { padding-top: 12px; }
 .duo-pair { display: flex; align-items: center; justify-content: center; gap: 4%; }
 .duo { position: relative; }
 .duo::after { content: ""; position: absolute; inset: 0; background: center / 100% 100% no-repeat; pointer-events: none; }
@@ -443,7 +434,6 @@ footer { padding-block: 22px; background: var(--panel); }
 .duo-open img { left: 3.88%; top: 5.34%; width: 92.24%; height: 89.319%; }
 .duo { filter: drop-shadow(0 18px 28px rgba(0,0,0,.14)); }
 @media (max-width: 700px) { .duo-pair { flex-direction: column; gap: 28px; } .duo-closed { width: 52%; } .duo-open { width: 100%; } }
-.duo-figure figcaption { margin-top: 22px; color: var(--secondary); font-size: 17px; }
 .screen-fade { position: absolute; inset: 0; z-index: 3; background: #fff; opacity: 0; pointer-events: none; }
 /* Phones: once the 3D iPhone has taken over, the CSS phone underneath only lays out and plays the video,
    so it gives up its 3D transform, depth layers and bezel art (nothing to composite on every scroll frame). */
@@ -484,8 +474,9 @@ footer { padding-block: 22px; background: var(--panel); }
     <div class="intro-sticky">
       <div class="glow" id="glow"></div>
       <div class="copy" id="introCopy">
-        <h1 id="headline">A quiet place<br><span class="grad">to read Scripture.</span></h1>
-        <p class="lede-dark">Just you and the Word. Everything else steps aside while you read, and comes back when you reach for it.</p>
+        <h1 id="headline">Just you<br><span class="grad">and the Word.</span></h1>
+        <p class="lede-dark">Real pages. Room in the margins. Nothing else asking for your attention.</p>
+        <p class="lede-dark free"><b>Free. No account. No ads.</b></p>
         <p class="soon">Coming soon to the App Store</p>
       </div>
       <div class="iphone hero-phone" id="heroPhone" aria-hidden="true"><span class="edge3d" style="--i:1"></span><span class="edge3d" style="--i:2"></span><span class="edge3d" style="--i:3"></span><span class="edge3d" style="--i:4"></span><span class="edge3d" style="--i:5"></span><span class="edge3d" style="--i:6"></span><span class="edge3d" style="--i:7"></span><span class="edge3d" style="--i:8"></span><span class="edge3d" style="--i:9"></span><span class="edge3d" style="--i:10"></span><span class="edge3d" style="--i:11"></span><span class="edge3d" style="--i:12"></span><span class="edge3d" style="--i:13"></span><span class="edge3d" style="--i:14"></span><span class="edge3d" style="--i:15"></span><span class="edge3d" style="--i:16"></span>
@@ -499,47 +490,56 @@ footer { padding-block: 22px; background: var(--panel); }
     </div>
   </section>
 
-
-
-
-
-  
-
-  <section class="features" id="features" aria-labelledby="features-title">
+  <section class="features" id="features" aria-label="Reading and marking">
     <div class="wrap">
-      <h2 id="features-title">Less to manage. More time in the Word.</h2>
       <div class="feature-grid">
         <article class="card-reading">
-          <div class="card-copy"><h3>Nothing between you and the page</h3><p>Pages that turn like paper, in the King James Version, Berean Standard Bible or Reina-Valera 1909. No feeds, no ads, no noise.</p></div>
-          <div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/n-25fe7604a3.png" width="414" height="900" alt="A passage in the Bible Nook reader with the verse actions open" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div>
+          <div class="card-copy"><h3>Nothing but the page.</h3><p>Pages that turn like paper, with Christ's words in red. King James, Berean Standard, Reina-Valera and more.</p></div>
+          <div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/shot-reader.png" width="828" height="1800" alt="A page of John 3 in the Bible Nook reader, Christ's words in red and one verse highlighted" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div>
         </article>
-        <article class="card-notes"><div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/n-8f8616451f.png" width="414" height="900" alt="Notes and highlights with bookmarks" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div><div class="card-copy"><h3>Keep the verses that stay with you</h3><p>A colour, an underline or a few words in the margin: simple ways to remember what spoke to you, and find it again.</p></div></article>
-        <article class="card-listen"><div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/n-e3421ece5f.png" width="414" height="900" alt="A chapter being read aloud, each word lighting up as it is spoken" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div><div class="card-copy"><h3>When your eyes need rest</h3><p>Let any chapter be read aloud, each word lighting up as it is spoken. Set a timer for a quiet few minutes.</p></div></article>
-        <article class="card-reading card-cards">
-          <div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/n-7433d5ead1.png" width="414" height="900" alt="Notes shown as cards, grouped by date and filtered by book" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div>
-          <div class="card-copy"><h3>Your reflections, gathered</h3><p>Every note in one calm place, newest first. Pin the ones you return to, and find any word you wrote.</p></div>
+        <article class="card-notes"><div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/shot-notes.png" width="828" height="1800" alt="Notes and highlights with bookmarks" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div><div class="card-copy"><h3>Write in the margins.</h3><p>Colour a verse, underline it, leave a few words beside it. Years from now, you'll find every one.</p></div></article>
+        <article class="card-listen"><div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/shot-listen.png" width="828" height="1800" alt="A chapter being read aloud, each word lighting up as it is spoken" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div><div class="card-copy"><h3>Read, or be read to.</h3><p>Any chapter aloud, word by word.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="habit" aria-label="A daily habit">
+    <div class="wrap">
+      <div class="feature-grid">
+        <article class="card-reading card-habit">
+          <div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/shot-home-tree.png" width="828" height="1800" alt="The home screen showing a reading streak and a growing tree" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div>
+          <div class="card-copy"><h3>Read today. Watch it grow.</h3><p>A plan to follow, and a tree that grows with every book you read.</p></div>
+        </article>
+        <article class="card-medals"><div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/shot-medals.png" width="828" height="1800" alt="Stained-glass medals for Genesis, Exodus, Ruth, Psalms and more books" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div><div class="card-copy"><h3>A medal for every book.</h3><p>Sixty-six books, each with its own, in stained glass.</p></div></article>
+        <article class="card-friends">
+          <div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/shot-community.png" width="828" height="1800" alt="The Community timeline: a friend's new medal, a verse she marked, and a finished plan" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div>
+          <div class="card-copy"><h3>Read it together.</h3><p>Share a plan with the people you invite, and find their highlights in your margin.</p></div>
+        </article>
+        <article class="card-reading card-watch">
+          <div class="card-copy"><h3>Never far from reach.</h3><p>Today's reading on your Lock Screen and your wrist.</p></div>
+          <div class="card-media"><div class="watches">
+            <div class="watch-frame"><img src="images/shot-watch-today.png" alt="Today's reading on Apple Watch" loading="lazy"></div>
+            <div class="watch-frame"><img src="images/shot-watch-verse.png" alt="The verse of the day on Apple Watch" loading="lazy"></div>
+          </div></div>
         </article>
       </div>
     </div>
   </section>
 
-
   <section class="stage spread" aria-labelledby="spread-title">
     <div class="wrap">
-      <span class="eyebrow-dark reveal">iPad</span>
+      <span class="eyebrow-dark reveal">iPad · Apple Pencil</span>
       <h2 id="spread-title" class="big reveal">An open book.</h2>
-      <p class="lede-dark reveal">Turn iPad on its side and it becomes a book: two pages, <b>a real page turn</b>, and nothing else on the screen.</p>
+      <p class="lede-dark reveal">Two pages on the table, and a Pencil to mark them.</p>
       <div class="ipad" id="spreadIpad">
         <div class="band"><div class="bezel"><div class="screen"><video class="screen-video" id="spreadVideo" src="images/ipad-turn.mp4?v=3" poster="images/ipad-turn.jpg?v=3" muted playsinline preload="metadata" aria-label="Turning a page on iPad in landscape, with two facing pages"></video></div></div></div>
         <span class="cam"></span>
       </div>
     </div>
   </section>
-  <section class="stage pencil-scene" aria-labelledby="pencil-title">
+
+  <section class="stage pencil-scene" aria-label="Apple Pencil">
     <div class="wrap">
-      <span class="eyebrow-dark reveal">Apple Pencil</span>
-      <h2 id="pencil-title" class="big reveal">Mark what speaks to you.<br><span class="grad">Then back to the page.</span></h2>
-      <p class="lede-dark reveal">Draw across a verse and a few colours appear at the tip of your Pencil. Choose one, and the page is quiet again.</p>
       <div class="ipad pen-stage" id="penStage" role="img" aria-label="Recording of Bible Nook: Apple Pencil draws across Acts 5:3, the curved colour menu opens at its tip, and pink fills the verse">
         <div class="band"><div class="bezel"><div class="screen">
           <video class="screen-video" id="penVideo" src="images/ipad-pencil.mp4?v=3" poster="images/ipad-pencil.jpg?v=3" muted playsinline preload="metadata" aria-hidden="true"></video>
@@ -567,14 +567,15 @@ footer { padding-block: 22px; background: var(--panel); }
       <button class="replay" id="replay" type="button">↻ Play again</button>
     </div>
   </section>
+
   <section class="section" id="ipad" aria-labelledby="ipad-title">
     <div class="wrap">
       <h2 id="ipad-title">Room to think.</h2>
-      <p class="lede">On iPad, write in the margins as you would in a paper Bible, and let the page stay the centre of it all.</p>
+      <p class="lede">On iPad, the page stays the centre of it all.</p>
       <article class="pencil">
         <div class="card-copy">
-          <h3>Write in the margins</h3>
-          <p>Type a thought or write it by hand. A finger still turns the page while the Pencil marks it.</p>
+          <h3>A Pencil in the margins.</h3>
+          <p>Type a thought, or write it by hand.</p>
           <ul>
             <li>Rest your hand on the page as you write</li>
             <li>Hover to see a colour before you choose it</li>
@@ -585,60 +586,11 @@ footer { padding-block: 22px; background: var(--panel); }
       </article>
     </div>
   </section>
-  <section class="stage lineup" aria-labelledby="lineup-title">
-    <div class="wrap">
-      <span class="eyebrow-dark reveal">iPhone · iPad · Apple Watch</span>
-      <h2 id="lineup-title" class="big reveal">Pick up where<br>you left off.</h2>
-      <p class="lede-dark reveal">Your place comes with you to <b>whichever device is in your hand</b>, so the next chapter is always a moment away.</p>
-      <div class="lineup-stage" id="lineup">
-        <div class="ipad"><div class="band"><div class="bezel"><div class="screen"><video class="screen-video" id="lineupVideo" src="images/ipad-highlight.mp4?v=3" poster="images/ipad-highlight.jpg?v=3" muted playsinline preload="metadata" aria-label="Selecting Acts 5:16 on iPad: the words shimmer in rainbow colours, then the chosen colour washes in"></video></div></div></div><span class="cam"></span></div>
-        <div class="watch"><span class="crown"></span><span class="side"></span><div class="case"><div class="glass"><img src="images/n-bc7745f608.png" alt="Today's reading on Apple Watch" loading="lazy"></div></div></div>
-        <div class="iphone">
-          <div class="slab"></div>
-          <span class="btn action"></span><span class="btn vup"></span><span class="btn vdown"></span><span class="btn power"></span>
-          <div class="band"><div class="bezel"><div class="screen"><img src="images/n-a1ee7d94f7.png" alt="The Bible Nook home screen with a reading streak" loading="lazy"><span class="island"></span></div></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="section alt" id="habit" aria-labelledby="habit-title">
-    <div class="wrap">
-      <h2 id="habit-title">Stay with it.</h2>
-      <p class="lede">Gentle encouragement to come back tomorrow, never pressure.</p>
-      <div class="feature-grid">
-        <article class="card-habit"><div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/n-a1ee7d94f7.png" width="414" height="900" alt="The home screen showing a reading streak and a growing tree" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div><div class="card-copy"><h3>A little every day</h3><p>Follow a plan at your own pace. Your streak and a small tree grow quietly as you read.</p></div></article>
-        <article class="card-medals"><div class="card-media"><div class="device"><span class="device-control device-control-action" aria-hidden="true"></span><span class="device-control device-control-volume-up" aria-hidden="true"></span><span class="device-control device-control-volume-down" aria-hidden="true"></span><span class="device-control device-control-power" aria-hidden="true"></span><div class="device-screen"><img src="images/n-3799897d58.png" width="414" height="900" alt="A gallery of medals, earned and still to earn" loading="lazy"><span class="device-island" aria-hidden="true"></span></div></div></div><div class="card-copy"><h3>Milestones along the way</h3><p>Quiet markers for days read, books finished and plans completed, there when you want to look back.</p></div></article>
-        <article class="card-watch">
-          <div class="card-media"><div class="watches">
-            <div class="watch-frame"><img src="images/n-bc7745f608.png" alt="Today's reading on Apple Watch" loading="lazy"></div>
-            <div class="watch-frame"><img src="images/n-edae1b1edc.png" alt="The verse of the day on Apple Watch" loading="lazy"></div>
-          </div></div>
-          <div class="card-copy"><h3>Today's reading, close at hand</h3><p>On your Lock Screen and your wrist, so it's there whenever you have a quiet moment.</p></div>
-        </article>
-        <article class="card-friends">
-          <div class="card-media"><div class="stack">
-            <div class="post"><div class="who"><span>🐑</span>Sarah<small>Today</small></div><q>Be still, and know that I am God.</q><div class="meta"><span>Psalms 46:10 · KJV</span><b>♥ 3</b></div></div>
-            <div class="post"><div class="who"><span>🦁</span>Daniel<small>14-day streak</small></div><q>Thy word is a lamp unto my feet.</q><div class="meta"><span>Psalms 119:105 · KJV</span><b>♥ 5</b></div></div>
-          </div></div>
-          <div class="card-copy"><h3>Read together, privately</h3><p>Share a verse or read a plan with the people you invite, and no one else. Entirely optional.</p></div>
-        </article>
-      </div>
-    </div>
-  </section>
 
-  <section class="platforms" aria-labelledby="platform-title">
-    <div class="wrap platform-grid">
-      <h2 id="platform-title">On iPhone, iPad, and Apple Watch.</h2>
-      <div>
-        <p>Your highlights, notes, plans and streak stay in step across every device through iCloud.</p>
-        <p>Free, with no account, ads or tracking. Coming soon to the App Store.</p>
-      </div>
-    </div>
-  </section>
-  <section class="section duo-section" id="duo" aria-labelledby="duo-title">
+  <section class="section" id="duo" aria-labelledby="duo-title">
     <div class="wrap">
       <h2 id="duo-title">Unfold the book.</h2>
-      <p class="lede">On iPhone Duo, read a quick verse on the outside. Open it, and your place opens with it, two pages side by side.</p>
+      <p class="lede">Closed, one page. Open, two.</p>
       <figure class="duo-figure">
         <div class="duo-pair">
           <div class="duo duo-closed" role="img" aria-label="iPhone Duo closed, reading John 1 on the outer screen">
@@ -648,19 +600,45 @@ footer { padding-block: 22px; background: var(--panel); }
             <img src="images/duo-open.jpg" width="1300" height="914" alt="" loading="lazy">
           </div>
         </div>
-        <figcaption>Closed, one page. Open, two.</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="stage lineup" aria-labelledby="lineup-title">
+    <div class="wrap">
+      <span class="eyebrow-dark reveal">iPhone · iPad · Apple Watch</span>
+      <h2 id="lineup-title" class="big reveal">Your markings<br>go with you.</h2>
+      <p class="lede-dark reveal">Every highlight and note, on each of your devices.</p>
+      <div class="lineup-stage" id="lineup">
+        <div class="ipad"><div class="band"><div class="bezel"><div class="screen"><video class="screen-video" id="lineupVideo" src="images/ipad-highlight.mp4?v=3" poster="images/ipad-highlight.jpg?v=3" muted playsinline preload="metadata" aria-label="Selecting Acts 5:16 on iPad: the words shimmer in rainbow colours, then the chosen colour washes in"></video></div></div></div><span class="cam"></span></div>
+        <div class="watch"><span class="crown"></span><span class="side"></span><div class="case"><div class="glass"><img src="images/shot-watch-today.png" alt="Today's reading on Apple Watch" loading="lazy"></div></div></div>
+        <div class="iphone">
+          <div class="slab"></div>
+          <span class="btn action"></span><span class="btn vup"></span><span class="btn vdown"></span><span class="btn power"></span>
+          <div class="band"><div class="bezel"><div class="screen"><img src="images/shot-home.png" alt="The Bible Nook home screen with a reading streak" loading="lazy"><span class="island"></span></div></div></div>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="section alt" aria-labelledby="privacy-title">
     <div class="wrap">
-      <h2 id="privacy-title">Yours alone.</h2>
-      <p class="lede">Bible Nook has no servers of its own. What you read and write stays with you.</p>
+      <h2 id="privacy-title">Between you and the Word.</h2>
+      <p class="lede">No account. No ads. No one watching what you read.</p>
       <div class="privacy">
-        <div><h3>No account</h3><p>Open the app and start reading. Nothing to sign up for.</p></div>
+        <div><h3>No servers</h3><p>Bible Nook has none of its own. What you read and write stays with you.</p></div>
         <div><h3>Your iCloud</h3><p>Notes and highlights sync through your own iCloud, which we can't see.</p></div>
         <div><h3>No ads or tracking</h3><p>No analytics, no profiles, nothing sold. <a href="privacy.html">Privacy Policy</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="platforms" aria-labelledby="platform-title">
+    <div class="wrap platform-grid">
+      <h2 id="platform-title">Find your nook.</h2>
+      <div>
+        <p>Free on iPhone, iPad and Apple Watch.</p>
+        <p>Coming soon to the App Store.</p>
       </div>
     </div>
   </section>
